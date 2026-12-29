@@ -37,6 +37,15 @@ class ParseTest(unittest.TestCase):
             collector.parse_sources(
                 "- id: a\n  url: https://x.example\n- id: a\n  url: https://y.example\n")
 
+    def test_invalid_source_type_interval_and_scheme_rejected(self):
+        for config in (
+            "- id: a\n  url: https://x.example\n  type: mystery\n",
+            "- id: a\n  url: https://x.example\n  type: page\n  every: 2d\n",
+            "- id: a\n  url: file:///etc/passwd\n  type: page\n",
+        ):
+            with self.subTest(config=config), self.assertRaises(ValueError):
+                collector.parse_sources(config)
+
 
 class ExtractTest(unittest.TestCase):
     def test_nav_and_script_stripped(self):
@@ -44,6 +53,19 @@ class ExtractTest(unittest.TestCase):
         self.assertIn("Free tier: 100", text)
         self.assertNotIn("menu", text)
         self.assertNotIn("var free", text)
+
+    def test_html_table_keeps_numeric_limit_with_its_label(self):
+        html = (b"<html><body><main><table>"
+                b"<tr><th>Metric</th><th>Free tier</th></tr>"
+                b"<tr><td>Rate limit</td><td>30</td></tr>"
+                b"</table><p>Additional descriptive content to pass minimum text length.</p>"
+                b"</main></body></html>")
+        text, _ = collector.extract(html, "text/html", SOURCE["url"])
+        self.assertIn("Rate limit | 30", text)
+        removed, added = collector.relevant_changes(
+            "Rate limit | 30", "Rate limit | 10")
+        self.assertEqual(removed, ["Rate limit | 30"])
+        self.assertEqual(added, ["Rate limit | 10"])
 
     def test_json_canonicalised(self):
         text, _ = collector.extract(b'{"b": 1, "a": "free"}', "application/json",
@@ -99,6 +121,32 @@ class LifecycleTest(unittest.TestCase):
         result = self.check(fetch)
         self.assertEqual(result["state"]["status"], "slow")
         self.assertEqual(len(calls), 1)
+
+    def test_slow_recovers_after_successful_200_without_content_change(self):
+        first = self.check(fetcher_returning(PAGE_V1))
+        slow_state = dict(first["state"], status="slow")
+        recovered = self.check(fetcher_returning(PAGE_V1), slow_state,
+                               NOW + timedelta(days=1))
+        self.assertEqual(recovered["outcome"], "unchanged")
+        self.assertEqual(recovered["state"]["status"], "active")
+
+    def test_slow_recovers_after_successful_304(self):
+        slow_state = {"status": "slow", "etag": '"v1"', "fails": 2}
+        def not_modified(url, etag, last_modified, timeout):
+            return {"status": 304}
+        recovered = self.check(not_modified, slow_state)
+        self.assertEqual(recovered["outcome"], "unchanged")
+        self.assertEqual(recovered["state"]["status"], "active")
+        self.assertEqual(recovered["state"]["fails"], 0)
+
+    def test_missing_snapshot_is_reseeded_when_hash_is_unchanged(self):
+        digest = collector.hashlib.sha256(
+            collector.extract(PAGE_V1, "text/html", SOURCE["url"])[0].encode("utf-8")
+        ).hexdigest()
+        state = {"status": "active", "hash": digest, "fails": 0}
+        result = self.check(fetcher_returning(PAGE_V1), state)
+        self.assertEqual(result["outcome"], "unchanged")
+        self.assertTrue(collector.snapshot_path(self.snapshots, SOURCE["id"]).exists())
 
     def test_three_failures_become_broken(self):
         state = None
