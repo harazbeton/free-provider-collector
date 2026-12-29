@@ -35,6 +35,7 @@ jobs:
           git config user.name "collector-bot"
           git config user.email "collector-bot@users.noreply.github.com"
           git add state.jsonl report.md collector-engine/catalog.draft.json
+          git add -f snapshots/
           if git diff --cached --quiet; then
             echo "no changes"
           else
