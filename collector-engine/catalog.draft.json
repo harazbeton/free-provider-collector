@@ -1,0 +1,3229 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-28T05:38:01Z",
+  "records": [
+    {
+      "id": "google-gemini",
+      "name": "Google Gemini API (AI Studio)",
+      "official_url": "https://ai.google.dev/gemini-api/docs/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://aistudio.google.com/apikey",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://ai.google.dev/gemini-api/docs/models",
+          "https://ai.google.dev/gemini-api/docs/rate-limits",
+          "https://aistudio.google.com/apikey"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "google.dev",
+        "google.com"
+      ]
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "official_url": "https://console.groq.com/docs/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://console.groq.com/keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://console.groq.com/docs/models",
+          "https://console.groq.com/docs/rate-limits",
+          "https://console.groq.com/keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "groq.com"
+      ]
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "official_url": "https://openrouter.ai/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://openrouter.ai/keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://openrouter.ai/models",
+          "https://openrouter.ai/docs/api_reference/limits",
+          "https://openrouter.ai/keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "openrouter.ai"
+      ]
+    },
+    {
+      "id": "cloudflare-workers-ai",
+      "name": "Cloudflare Workers AI",
+      "official_url": "https://developers.cloudflare.com/workers-ai/models/",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://developers.cloudflare.com/workers-ai/models/",
+          "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+          "https://dash.cloudflare.com/?to=/:account/ai/workers-ai"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "cloudflare.com"
+      ]
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "official_url": "https://docs.cohere.com/docs/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://dashboard.cohere.com/api-keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.cohere.com/docs/models",
+          "https://docs.cohere.com/docs/rate-limits",
+          "https://dashboard.cohere.com/api-keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "cohere.com"
+      ]
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras",
+      "official_url": "https://inference-docs.cerebras.ai/models/overview",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://inference-docs.cerebras.ai/models/overview",
+          "https://inference-docs.cerebras.ai/support/rate-limits"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "cerebras.ai"
+      ]
+    },
+    {
+      "id": "huggingface",
+      "name": "HuggingFace",
+      "official_url": "https://huggingface.co/models?inference_provider=all",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://huggingface.co/models?inference_provider=all",
+          "https://huggingface.co/docs/inference-providers/en/pricing",
+          "https://huggingface.co/settings/tokens"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "huggingface.co"
+      ]
+    },
+    {
+      "id": "siliconflow",
+      "name": "SiliconFlow",
+      "official_url": "https://www.siliconflow.cn/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.siliconflow.cn/models",
+          "https://docs.siliconflow.cn/docs/userguide/faqs/rate-limit-and-upgradation",
+          "https://cloud.siliconflow.cn/account/ak"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "siliconflow.cn"
+      ]
+    },
+    {
+      "id": "zai-glm",
+      "name": "Z.ai (Zhipu AI / GLM)",
+      "official_url": "https://docs.z.ai/guides/overview/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.z.ai/guides/overview/pricing",
+          "https://z.ai/manage-apikey/apikey-list"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "z.ai"
+      ]
+    },
+    {
+      "id": "ibm-watsonx",
+      "name": "IBM watsonx.ai (Lite plan)",
+      "official_url": "https://www.ibm.com/docs/en/watsonx/saas?topic=solutions-supported-foundation-models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.ibm.com/docs/en/watsonx/saas?topic=solutions-supported-foundation-models",
+          "https://www.ibm.com/docs/en/watsonx/saas?topic=cloud-watsonxai-runtime-plans"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "ibm.com"
+      ]
+    },
+    {
+      "id": "ovhcloud-ai-endpoints",
+      "name": "OVHcloud AI Endpoints",
+      "official_url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "ovhcloud.com"
+      ]
+    },
+    {
+      "id": "fireworks-ai",
+      "name": "Fireworks AI",
+      "official_url": "https://fireworks.ai/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://app.fireworks.ai/settings/users/api-keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://fireworks.ai/models",
+          "https://docs.fireworks.ai/faq-new/billing-pricing/",
+          "https://app.fireworks.ai/settings/users/api-keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "fireworks.ai"
+      ]
+    },
+    {
+      "id": "baseten",
+      "name": "Baseten",
+      "official_url": "https://docs.baseten.co/inference/model-apis/overview",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.baseten.co/inference/model-apis/overview",
+          "https://www.baseten.co/pricing/",
+          "https://app.baseten.co/settings/api_keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "baseten.co"
+      ]
+    },
+    {
+      "id": "ai21",
+      "name": "AI21 Labs",
+      "official_url": "https://docs.ai21.com/docs/usage-cost",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.ai21.com/docs/usage-cost"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "ai21.com"
+      ]
+    },
+    {
+      "id": "nlpcloud",
+      "name": "NLP Cloud",
+      "official_url": "https://nlpcloud.com/pricing.html",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://nlpcloud.com/pricing.html"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "nlpcloud.com"
+      ]
+    },
+    {
+      "id": "alibaba-model-studio",
+      "name": "Alibaba Cloud (Model Studio)",
+      "official_url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+          "https://www.alibabacloud.com/help/en/model-studio/new-free-quota",
+          "https://modelstudio.console.alibabacloud.com/ap-southeast-1/settings/api-key"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "alibabacloud.com"
+      ]
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "official_url": "https://modal.com/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://modal.com/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "modal.com"
+      ]
+    },
+    {
+      "id": "sambanova",
+      "name": "SambaNova Cloud",
+      "official_url": "https://docs.sambanova.ai/docs/en/models/sambacloud-models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.sambanova.ai/docs/en/models/sambacloud-models",
+          "https://cloud.sambanova.ai/plans",
+          "https://cloud.sambanova.ai/apis"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "sambanova.ai"
+      ]
+    },
+    {
+      "id": "scaleway",
+      "name": "Scaleway Generative APIs",
+      "official_url": "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.scaleway.com/en/docs/generative-apis/reference-content/supported-models/",
+          "https://www.scaleway.com/en/pricing/model-as-a-service/"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "scaleway.com"
+      ]
+    },
+    {
+      "id": "nvidia-nim",
+      "name": "NVIDIA NIM",
+      "official_url": "https://build.nvidia.com/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://build.nvidia.com/models",
+          "https://build.nvidia.com/"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "nvidia.com"
+      ]
+    },
+    {
+      "id": "vercel-ai-gateway",
+      "name": "Vercel AI Gateway",
+      "official_url": "https://vercel.com/ai-gateway/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fai-gateway%2Fapi-keys%3FshowCreateKeyModal%3Dtrue&title=AI+Gateway+API+Keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://vercel.com/ai-gateway/models",
+          "https://vercel.com/docs/ai-gateway/pricing",
+          "https://vercel.com/d?to=%2F%5Bteam%5D%2F%7E%2Fai-gateway%2Fapi-keys%3FshowCreateKeyModal%3Dtrue&title=AI+Gateway+API+Keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "vercel.com"
+      ]
+    },
+    {
+      "id": "jina-ai",
+      "name": "Jina AI",
+      "official_url": "https://jina.ai/models/",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://jina.ai/models/",
+          "https://jina.ai/embeddings/"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "jina.ai"
+      ]
+    },
+    {
+      "id": "deepgram",
+      "name": "Deepgram",
+      "official_url": "https://developers.deepgram.com/docs/models-languages-overview",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://developers.deepgram.com/docs/models-languages-overview",
+          "https://deepgram.com/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "deepgram.com"
+      ]
+    },
+    {
+      "id": "assemblyai",
+      "name": "AssemblyAI",
+      "official_url": "https://www.assemblyai.com/docs/getting-started/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.assemblyai.com/docs/getting-started/models",
+          "https://www.assemblyai.com/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "assemblyai.com"
+      ]
+    },
+    {
+      "id": "mixedbread",
+      "name": "Mixedbread",
+      "official_url": "https://www.mixedbread.com/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://platform.mixedbread.com/platform?next=api-keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.mixedbread.com/pricing",
+          "https://platform.mixedbread.com/platform?next=api-keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "mixedbread.com"
+      ]
+    },
+    {
+      "id": "ai-horde",
+      "name": "AI Horde",
+      "official_url": "https://aihorde.net/",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://aihorde.net/"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "aihorde.net"
+      ]
+    },
+    {
+      "id": "modelscope",
+      "name": "ModelScope (API-Inference)",
+      "official_url": "https://modelscope.cn/models?filter=inference_type&tabKey=task",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://modelscope.cn/models?filter=inference_type&tabKey=task",
+          "https://www.modelscope.cn/docs/model-service/API-Inference/intro",
+          "https://modelscope.cn/my/myaccesstoken"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "modelscope.cn"
+      ]
+    },
+    {
+      "id": "pollinations",
+      "name": "Pollinations.ai",
+      "official_url": "https://gen.pollinations.ai/docs",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://gen.pollinations.ai/docs"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "pollinations.ai"
+      ]
+    },
+    {
+      "id": "runware",
+      "name": "Runware",
+      "official_url": "https://runware.ai/docs/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://runware.ai/docs/models",
+          "https://runware.ai/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "runware.ai"
+      ]
+    },
+    {
+      "id": "pinecone-inference",
+      "name": "Pinecone Inference",
+      "official_url": "https://docs.pinecone.io/models/overview",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.pinecone.io/models/overview",
+          "https://www.pinecone.io/pricing/"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "pinecone.io"
+      ]
+    },
+    {
+      "id": "twelve-labs",
+      "name": "Twelve Labs (Marengo Embed)",
+      "official_url": "https://docs.twelvelabs.io/docs/concepts/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.twelvelabs.io/docs/concepts/models",
+          "https://www.twelvelabs.io/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "twelvelabs.io"
+      ]
+    },
+    {
+      "id": "ocr-space",
+      "name": "OCR.space",
+      "official_url": "https://ocr.space/ocrapi",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://ocr.space/ocrapi"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "ocr.space"
+      ]
+    },
+    {
+      "id": "llamaparse",
+      "name": "LlamaParse (LlamaCloud)",
+      "official_url": "https://www.llamaindex.ai/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.llamaindex.ai/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "llamaindex.ai"
+      ]
+    },
+    {
+      "id": "nanonets",
+      "name": "Nanonets",
+      "official_url": "https://nanonets.com/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://nanonets.com/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "nanonets.com"
+      ]
+    },
+    {
+      "id": "moondream",
+      "name": "Moondream Cloud",
+      "official_url": "https://moondream.ai/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://moondream.ai/c/cloud/api-keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://moondream.ai/pricing",
+          "https://moondream.ai/c/cloud/api-keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "moondream.ai"
+      ]
+    },
+    {
+      "id": "speechmatics",
+      "name": "Speechmatics",
+      "official_url": "https://docs.speechmatics.com/speech-to-text/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://portal.speechmatics.com/settings/api-keys/",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.speechmatics.com/speech-to-text/models",
+          "https://www.speechmatics.com/pricing",
+          "https://portal.speechmatics.com/settings/api-keys/"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "speechmatics.com"
+      ]
+    },
+    {
+      "id": "speechify",
+      "name": "Speechify API",
+      "official_url": "https://speechify.ai/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://speechify.ai/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "speechify.ai"
+      ]
+    },
+    {
+      "id": "unreal-speech",
+      "name": "Unreal Speech",
+      "official_url": "https://unrealspeech.com/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://unrealspeech.com/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "unrealspeech.com"
+      ]
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "official_url": "https://elevenlabs.io/docs/overview/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://elevenlabs.io/app/api/api-keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://elevenlabs.io/docs/overview/models",
+          "https://elevenlabs.io/pricing",
+          "https://elevenlabs.io/app/api/api-keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "elevenlabs.io"
+      ]
+    },
+    {
+      "id": "sarvam-ai",
+      "name": "Sarvam AI",
+      "official_url": "https://docs.sarvam.ai/api/token-factory/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.sarvam.ai/api/token-factory/models",
+          "https://docs.sarvam.ai/api/getting-started/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "sarvam.ai"
+      ]
+    },
+    {
+      "id": "gladia",
+      "name": "Gladia",
+      "official_url": "https://www.gladia.io/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.gladia.io/pricing",
+          "https://app.gladia.io/apikeys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "gladia.io"
+      ]
+    },
+    {
+      "id": "rime",
+      "name": "Rime",
+      "official_url": "https://rime.ai/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://rime.ai/pricing",
+          "https://app.rime.ai/tokens"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "rime.ai"
+      ]
+    },
+    {
+      "id": "tencent-hunyuan",
+      "name": "Tencent Hunyuan",
+      "official_url": "https://cloud.tencent.com/document/product/1823/130051",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://cloud.tencent.com/document/product/1823/130051",
+          "https://cloud.tencent.com/document/product/1823/130053"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "tencent.com"
+      ]
+    },
+    {
+      "id": "voyage-ai",
+      "name": "Voyage AI",
+      "official_url": "https://docs.voyageai.com/docs/embeddings",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://dashboard.voyageai.com/organization/api-keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.voyageai.com/docs/embeddings",
+          "https://docs.voyageai.com/docs/pricing",
+          "https://dashboard.voyageai.com/organization/api-keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "voyageai.com"
+      ]
+    },
+    {
+      "id": "contextual-ai",
+      "name": "Contextual AI",
+      "official_url": "https://contextual.ai/pricing/",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://contextual.ai/pricing/"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "contextual.ai"
+      ]
+    },
+    {
+      "id": "cartesia",
+      "name": "Cartesia",
+      "official_url": "https://www.cartesia.ai/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://play.cartesia.ai/keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.cartesia.ai/pricing",
+          "https://play.cartesia.ai/keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "cartesia.ai"
+      ]
+    },
+    {
+      "id": "fish-audio",
+      "name": "Fish Audio",
+      "official_url": "https://fish.audio/plan/",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://fish.audio/app/api-keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://fish.audio/plan/",
+          "https://fish.audio/app/api-keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "fish.audio"
+      ]
+    },
+    {
+      "id": "camb-ai",
+      "name": "Camb.ai",
+      "official_url": "https://www.camb.ai/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.camb.ai/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "camb.ai"
+      ]
+    },
+    {
+      "id": "rev-ai",
+      "name": "Rev AI",
+      "official_url": "https://www.rev.ai/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.rev.ai/pricing",
+          "https://www.rev.ai/access-token"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "rev.ai"
+      ]
+    },
+    {
+      "id": "unstructured",
+      "name": "Unstructured",
+      "official_url": "https://unstructured.io/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://unstructured.io/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "unstructured.io"
+      ]
+    },
+    {
+      "id": "nutrient",
+      "name": "Nutrient (Data Extraction API)",
+      "official_url": "https://www.nutrient.io/api/pricing/data-extraction-api/",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.nutrient.io/api/pricing/data-extraction-api/"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "nutrient.io"
+      ]
+    },
+    {
+      "id": "photoroom",
+      "name": "Photoroom",
+      "official_url": "https://www.photoroom.com/api/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.photoroom.com/api/pricing",
+          "https://app.photoroom.com/api-dashboard"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "photoroom.com"
+      ]
+    },
+    {
+      "id": "poolside",
+      "name": "Poolside",
+      "official_url": "https://docs.poolside.ai/api/overview",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.poolside.ai/api/overview"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "poolside.ai"
+      ]
+    },
+    {
+      "id": "upstage",
+      "name": "Upstage",
+      "official_url": "https://console.upstage.ai/docs/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://console.upstage.ai/api-keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://console.upstage.ai/docs/models",
+          "https://console.upstage.ai/docs/getting-started",
+          "https://console.upstage.ai/api-keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "upstage.ai"
+      ]
+    },
+    {
+      "id": "veryfi",
+      "name": "Veryfi",
+      "official_url": "https://www.veryfi.com/pricing/",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.veryfi.com/pricing/"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "veryfi.com"
+      ]
+    },
+    {
+      "id": "voicegain",
+      "name": "Voicegain",
+      "official_url": "https://www.voicegain.ai/developers",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.voicegain.ai/developers"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "voicegain.ai"
+      ]
+    },
+    {
+      "id": "smallest-ai",
+      "name": "Smallest.ai (Waves)",
+      "official_url": "https://smallest.ai/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://smallest.ai/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "smallest.ai"
+      ]
+    },
+    {
+      "id": "retell-ai",
+      "name": "Retell AI",
+      "official_url": "https://www.retellai.com/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.retellai.com/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "retellai.com"
+      ]
+    },
+    {
+      "id": "datalab",
+      "name": "Datalab (Marker / Surya)",
+      "official_url": "https://documentation.datalab.to/",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://www.datalab.to/app/keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://documentation.datalab.to/",
+          "https://www.datalab.to/app/keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "datalab.to"
+      ]
+    },
+    {
+      "id": "wandb-inference",
+      "name": "W&B Inference",
+      "official_url": "https://docs.coreweave.com/products/inference/serverless/usage-limits",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.coreweave.com/products/inference/serverless/usage-limits"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "coreweave.com"
+      ]
+    },
+    {
+      "id": "typhoon",
+      "name": "Typhoon (SCB 10X)",
+      "official_url": "https://docs.opentyphoon.ai/en/faq/",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.opentyphoon.ai/en/faq/",
+          "https://playground.opentyphoon.ai/api-key"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "opentyphoon.ai"
+      ]
+    },
+    {
+      "id": "regolo",
+      "name": "Regolo.ai",
+      "official_url": "https://regolo.ai/pricing/",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://regolo.ai/pricing/"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "regolo.ai"
+      ]
+    },
+    {
+      "id": "google-agent-platform-express",
+      "name": "Google Gemini Enterprise Agent Platform (express mode)",
+      "official_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://console.cloud.google.com/agent-platform/studio/settings/api-keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview",
+          "https://console.cloud.google.com/agent-platform/studio/settings/api-keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "google.com"
+      ]
+    },
+    {
+      "id": "inception",
+      "name": "Inception (Mercury)",
+      "official_url": "https://docs.inceptionlabs.ai/get-started",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://platform.inceptionlabs.ai/dashboard/api-keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.inceptionlabs.ai/get-started",
+          "https://platform.inceptionlabs.ai/dashboard/api-keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "inceptionlabs.ai"
+      ]
+    },
+    {
+      "id": "aion-labs",
+      "name": "Aion Labs",
+      "official_url": "https://www.aionlabs.ai/docs/rate-limits/",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://www.aionlabs.ai/app/api-keys/",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.aionlabs.ai/docs/rate-limits/",
+          "https://www.aionlabs.ai/app/api-keys/"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "aionlabs.ai"
+      ]
+    },
+    {
+      "id": "meganova",
+      "name": "MegaNova AI",
+      "official_url": "https://docs.meganova.ai/free-model-quota",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.meganova.ai/free-model-quota"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "meganova.ai"
+      ]
+    },
+    {
+      "id": "sea-lion",
+      "name": "SEA-LION API (AI Singapore)",
+      "official_url": "https://docs.sea-lion.ai/guides/inferencing/api",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.sea-lion.ai/guides/inferencing/api"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "sea-lion.ai"
+      ]
+    },
+    {
+      "id": "azure-speech",
+      "name": "Azure Speech in Foundry Tools (Free F0)",
+      "official_url": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-services-quotas-and-limits",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-services-quotas-and-limits"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "microsoft.com"
+      ]
+    },
+    {
+      "id": "lemonfox",
+      "name": "Lemonfox.ai",
+      "official_url": "https://www.lemonfox.ai/apis",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.lemonfox.ai/apis"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "lemonfox.ai"
+      ]
+    },
+    {
+      "id": "bytez",
+      "name": "Bytez",
+      "official_url": "https://bytez.com/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://bytez.com/models",
+          "https://docs.bytez.com/model-api/docs/billing",
+          "https://bytez.com/api/key"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "bytez.com"
+      ]
+    },
+    {
+      "id": "liquid-ai",
+      "name": "Liquid AI",
+      "official_url": "https://docs.liquid.ai/api/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.liquid.ai/api/models",
+          "https://www.liquid.ai/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "liquid.ai"
+      ]
+    },
+    {
+      "id": "public-ai",
+      "name": "Public AI Inference Utility",
+      "official_url": "https://platform.publicai.co/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://platform.publicai.co/settings/api-keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://platform.publicai.co/models",
+          "https://platform.publicai.co/plans",
+          "https://platform.publicai.co/settings/api-keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "publicai.co"
+      ]
+    },
+    {
+      "id": "stability-ai",
+      "name": "Stability AI",
+      "official_url": "https://docs.stability.ai/api-reference",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://platform.stability.ai/dashboard/api-keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.stability.ai/api-reference",
+          "https://docs.stability.ai/pricing",
+          "https://platform.stability.ai/dashboard/api-keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "stability.ai"
+      ]
+    },
+    {
+      "id": "plamo",
+      "name": "PLaMo API (Preferred Networks)",
+      "official_url": "https://docs.plamo.preferredai.jp/en/api",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.plamo.preferredai.jp/en/api",
+          "https://plamo.preferredai.jp/api"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "preferredai.jp"
+      ]
+    },
+    {
+      "id": "entrim",
+      "name": "Entrim",
+      "official_url": "https://entrim.ai/ai-models/",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://entrim.ai/ai-models/",
+          "https://entrim.ai/llm-inference"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "entrim.ai"
+      ]
+    },
+    {
+      "id": "infomaniak",
+      "name": "Infomaniak AI Services",
+      "official_url": "https://www.infomaniak.com/en/hosting/ai-services/open-source-models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.infomaniak.com/en/hosting/ai-services/open-source-models",
+          "https://www.infomaniak.com/en/support/faq/2845/getting-started-guide-ai-services-sovereign-ai-services"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "infomaniak.com"
+      ]
+    },
+    {
+      "id": "berget-ai",
+      "name": "Berget AI",
+      "official_url": "https://berget.ai/en/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://berget.ai/en/models",
+          "https://berget.ai/en/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "berget.ai"
+      ]
+    },
+    {
+      "id": "netlify-ai-gateway",
+      "name": "Netlify AI Gateway",
+      "official_url": "https://docs.netlify.com/build/ai-gateway/overview/#model-availability",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.netlify.com/build/ai-gateway/overview/#model-availability",
+          "https://docs.netlify.com/build/ai-gateway/overview/"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "netlify.com"
+      ]
+    },
+    {
+      "id": "requesty",
+      "name": "Requesty",
+      "official_url": "https://docs.requesty.ai/features/free-models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://app.requesty.ai/api-keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.requesty.ai/features/free-models",
+          "https://app.requesty.ai/api-keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "requesty.ai"
+      ]
+    },
+    {
+      "id": "kilo-gateway",
+      "name": "Kilo Gateway",
+      "official_url": "https://kilo.ai/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://kilo.ai/models",
+          "https://kilo.ai/docs/gateway/models-and-providers"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "kilo.ai"
+      ]
+    },
+    {
+      "id": "experiential-labs",
+      "name": "Experiential Labs",
+      "official_url": "https://platform.experientiallabs.ai/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": "https://platform.experientiallabs.ai/api-keys",
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://platform.experientiallabs.ai/models",
+          "https://www.experientiallabs.ai/pricing",
+          "https://platform.experientiallabs.ai/api-keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "experientiallabs.ai"
+      ]
+    },
+    {
+      "id": "google-cloud-tts",
+      "name": "Google Cloud Text-to-Speech",
+      "official_url": "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.cloud.google.com/text-to-speech/docs/list-voices-and-types",
+          "https://cloud.google.com/text-to-speech/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "google.com"
+      ]
+    },
+    {
+      "id": "google-cloud-stt",
+      "name": "Google Cloud Speech-to-Text",
+      "official_url": "https://cloud.google.com/speech-to-text/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://cloud.google.com/speech-to-text/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "google.com"
+      ]
+    },
+    {
+      "id": "google-cloud-vision",
+      "name": "Google Cloud Vision API",
+      "official_url": "https://docs.cloud.google.com/vision/docs/features-list",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.cloud.google.com/vision/docs/features-list",
+          "https://cloud.google.com/vision/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "google.com"
+      ]
+    },
+    {
+      "id": "amazon-bedrock",
+      "name": "Amazon Bedrock",
+      "official_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.aws.amazon.com/bedrock/latest/userguide/models-supported.html",
+          "https://aws.amazon.com/free/",
+          "https://console.aws.amazon.com/bedrock"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "amazon.com"
+      ]
+    },
+    {
+      "id": "oci-generative-ai",
+      "name": "OCI Generative AI",
+      "official_url": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/pretrained-models.htm",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.oracle.com/en-us/iaas/Content/generative-ai/pretrained-models.htm",
+          "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "oracle.com"
+      ]
+    },
+    {
+      "id": "reducto",
+      "name": "Reducto",
+      "official_url": "https://reducto.ai/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://reducto.ai/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "reducto.ai"
+      ]
+    },
+    {
+      "id": "lightning-ai",
+      "name": "Lightning AI Model APIs",
+      "official_url": "https://lightning.ai/docs/platform/inference/model-apis",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://lightning.ai/docs/platform/inference/model-apis"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "lightning.ai"
+      ]
+    },
+    {
+      "id": "azure-document-intelligence",
+      "name": "Azure Document Intelligence (Free F0)",
+      "official_url": "https://azure.microsoft.com/en-us/pricing/details/ai-document-intelligence/",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://azure.microsoft.com/en-us/pricing/details/ai-document-intelligence/"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "microsoft.com"
+      ]
+    },
+    {
+      "id": "nscale",
+      "name": "Nscale",
+      "official_url": "https://docs.nscale.com/docs/ai-services/models",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://docs.nscale.com/docs/ai-services/models",
+          "https://www.nscale.com/blog/what-is-serverless-inference"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "nscale.com"
+      ]
+    },
+    {
+      "id": "gonka-broker",
+      "name": "Gonka Broker",
+      "official_url": "https://gonkabroker.com/models/",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://gonkabroker.com/models/",
+          "https://gonkabroker.com/free-llm-api/"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "gonkabroker.com"
+      ]
+    },
+    {
+      "id": "moark",
+      "name": "Moark (Gitee AI)",
+      "official_url": "https://moark.com/serverless-api",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://moark.com/serverless-api",
+          "https://moark.com/docs/getting-started"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "moark.com"
+      ]
+    },
+    {
+      "id": "morph",
+      "name": "Morph",
+      "official_url": "https://www.morphllm.com/pricing",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://www.morphllm.com/pricing"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "morphllm.com"
+      ]
+    },
+    {
+      "id": "synap",
+      "name": "Synap by Linkrra",
+      "official_url": "https://synap402.com/models.html",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://synap402.com/models.html",
+          "https://synap402.com/free.html",
+          "https://synap402.com/account.html#keys"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "synap402.com"
+      ]
+    },
+    {
+      "id": "byteplus-modelark",
+      "name": "BytePlus ModelArk",
+      "official_url": "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-list",
+      "category": "api_provider",
+      "models": [],
+      "quota": {
+        "type": "unknown",
+        "amount_text": null,
+        "reset_or_expiry": null
+      },
+      "activation_conditions": [
+        "unknown"
+      ],
+      "access_label": "unknown",
+      "api_transferable": null,
+      "data_privacy": "unknown",
+      "activation_url": null,
+      "evidence": {
+        "level": "unverified",
+        "last_verified": null,
+        "source_urls": [
+          "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/model-list",
+          "https://ai.byteplus.com/ark/region:ap-southeast-1/docs/free-inference-quota"
+        ]
+      },
+      "lifecycle": "candidate",
+      "publish_section": "unverified",
+      "warning": "پیش‌نویس: سهمیه هنوز از سند رسمی استخراج و تأیید نشده است",
+      "notes": null,
+      "official_domains": [
+        "byteplus.com"
+      ]
+    }
+  ]
+}
