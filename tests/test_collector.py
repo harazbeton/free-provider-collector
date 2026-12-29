@@ -31,7 +31,7 @@ def fetcher_returning(body, status=200, content_type="text/html"):
 class ParseTest(unittest.TestCase):
     def test_flat_yaml_and_duplicates(self):
         sources = collector.parse_sources(
-            "- id: a\n  url: https://x.example\n  provider: null\n")
+            "- id: a\n  url: https://x.example\n  type: page\n  provider: null\n")
         self.assertEqual(sources[0]["provider"], None)
         with self.assertRaises(ValueError):
             collector.parse_sources(
