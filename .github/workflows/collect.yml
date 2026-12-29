@@ -1,0 +1,43 @@
+name: collect
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # daily ~08:47 Tehran
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: tests
+        run: |
+          python3 tests/test_collector.py
+          python3 collector-engine/tests/test_validate.py
+      - name: collect sources and diff
+        run: python3 collector.py
+      - name: rebuild and validate draft catalog
+        run: |
+          python3 collector-engine/make_draft_catalog.py sources.yaml collector-engine/catalog.draft.json
+          python3 collector-engine/validate.py collector-engine/catalog.draft.json
+      - name: commit results
+        run: |
+          git config user.name "collector-bot"
+          git config user.email "collector-bot@users.noreply.github.com"
+          git add state.jsonl report.md collector-engine/catalog.draft.json
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "collect: daily snapshot diff and draft catalog"
+            git push
+          fi
