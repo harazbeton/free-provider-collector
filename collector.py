@@ -36,6 +36,7 @@ KEYWORDS = [
 ]
 KEYWORD_RE = re.compile("|".join(re.escape(k) for k in KEYWORDS), re.IGNORECASE)
 EVERY_DAYS = {"1d": 1, "3d": 3, "7d": 7, "30d": 30}
+SOURCE_TYPES = {"page", "api", "dataset", "github"}
 MAX_BODY = 8 * 1024 * 1024
 MIN_TEXT = 100  # chars; below this a page is JS-empty, an error, not "unchanged"
 USER_AGENT = "free-provider-collector/0.1 (personal source watcher)"
@@ -100,6 +101,20 @@ def parse_sources(text: str) -> list[dict]:
     for s in sources:
         if not s.get("id") or not s.get("url"):
             raise ValueError(f"sources.yaml: source missing id/url: {s!r}")
+        source_type = s.get("type")
+        if source_type not in SOURCE_TYPES:
+            raise ValueError(
+                f"sources.yaml: source {s['id']!r} has unsupported type {source_type!r}; "
+                f"expected one of {sorted(SOURCE_TYPES)}")
+        every = s.get("every") or "1d"
+        if every not in EVERY_DAYS:
+            raise ValueError(
+                f"sources.yaml: source {s['id']!r} has invalid every {every!r}; "
+                f"expected one of {sorted(EVERY_DAYS)}")
+        parsed_url = urllib.parse.urlparse(str(s["url"]))
+        if parsed_url.scheme not in ("http", "https") or not parsed_url.netloc:
+            raise ValueError(
+                f"sources.yaml: source {s['id']!r} URL must be an absolute http(s) URL")
     return sources
 
 
@@ -113,6 +128,8 @@ class _TextExtractor(HTMLParser):
         self.chunks: list[str] = []
         self.links: list[str] = []
         self._skip_depth = 0
+        self._row: list[str] | None = None
+        self._cell: list[str] | None = None
 
     def handle_starttag(self, tag, attrs):
         if tag in self.SKIP:
@@ -121,14 +138,37 @@ class _TextExtractor(HTMLParser):
             href = dict(attrs).get("href")
             if href:
                 self.links.append(href)
+        if not self._skip_depth and tag == "tr" and self._row is None:
+            self._row = []
+        elif not self._skip_depth and tag in ("td", "th") and self._row is not None:
+            self._cell = []
 
     def handle_endtag(self, tag):
+        if tag in ("td", "th") and self._cell is not None and self._row is not None:
+            value = " ".join(self._cell).strip()
+            if value:
+                self._row.append(value)
+            self._cell = None
+        elif tag == "tr" and self._row is not None:
+            if self._cell is not None:
+                value = " ".join(self._cell).strip()
+                if value:
+                    self._row.append(value)
+                self._cell = None
+            if self._row:
+                self.chunks.append(" | ".join(self._row))
+            self._row = None
         if tag in self.SKIP and self._skip_depth:
             self._skip_depth -= 1
 
     def handle_data(self, data):
-        if not self._skip_depth and data.strip():
-            self.chunks.append(data.strip())
+        if self._skip_depth or not data.strip():
+            return
+        value = data.strip()
+        if self._cell is not None:
+            self._cell.append(value)
+        elif self._row is None:
+            self.chunks.append(value)
 
 
 def _clean_lines(lines: list[str]) -> list[str]:
@@ -333,8 +373,9 @@ def check_source(source: dict, state: dict | None, snapshots: Path,
     status = fetched.get("status")
 
     if status == 304:
-        base.update(status="active" if base["status"] != "slow" else "slow",
-                    last_ok=iso(now), fails=0)
+        # A 304 is a successful conditional fetch: the source is reachable
+        # even though its representation has not changed.
+        base.update(status="active", last_ok=iso(now), fails=0)
         result["outcome"] = "unchanged"
         return result
 
@@ -362,10 +403,14 @@ def check_source(source: dict, state: dict | None, snapshots: Path,
     new_hash = hashlib.sha256(text.encode("utf-8")).hexdigest()
     base.update(last_ok=iso(now), fails=0, etag=fetched.get("etag") or base["etag"],
                 last_modified=fetched.get("last_modified") or base["last_modified"])
-    if base["status"] in ("candidate", "broken"):
+    if base["status"] in ("candidate", "broken", "slow"):
         base["status"] = "active"
 
     if base["hash"] == new_hash:
+        # Older runs ignored snapshots/ in git. Re-seed a missing snapshot
+        # from the current successful response so future diffs have a base.
+        if read_snapshot(snapshots, sid) is None:
+            write_snapshot(snapshots, sid, text)
         result["outcome"] = "unchanged"
         # 60 days without a change: check monthly, never delete
         last_change = parse_iso(base["last_change"]) or parse_iso(base["last_ok"])
@@ -492,6 +537,13 @@ def main(argv=None) -> int:
         counts[r["outcome"]] = counts.get(r["outcome"], 0) + 1
     print(f"checked {len(results)} sources: {counts}")
     print(f"report: {args.report}")
+    failures = sum(r["outcome"] in ("error", "blocked") for r in results)
+    if results and failures > len(results) / 2:
+        print(
+            f"collector unhealthy: {failures}/{len(results)} checked sources failed",
+            file=sys.stderr,
+        )
+        return 1
     return 0
 
 
